@@ -1,0 +1,502 @@
+[
+ {
+  "prompt": "Describe the function of a computer motherboard",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Variable x is defined as \u201c4x + 2y = 10\u201d. Find the value of x.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Explain the concept of a bubble sort algorithm to a non-technical audience.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Compile a list of 5 US states located in the Mid West.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a function to calculate the factorial of a given number.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a function to convert a given string to uppercase.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Design an algorithm to find the maximum profit of a stock buy and sell?",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Generate a function for calculating the mean of a list.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Generate a function to sort a list of strings alphabetically",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Create a function to check whether two strings are anagrams.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Compile a list of five items that would help someone go camping.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Explain how a random forest algorithm achieves higher accuracy than individual decision trees.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a Python function that takes two integers and returns their least common multiple.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Describe a tool used for debugging a program.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Explain the differences between a variable and a constant.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a function to convert Fahrenheit to Celsius",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write an algorithm to find the minimum element in an array.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Delete the 2nd, 4th, and 5th element of the following array: [1, 2, 3, 4, 5, 6, 7].",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Generate a pseudocode for sorting an array.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Give me a CSS code to make the font size 20px.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write an algorithm to calculate the perimeter of a rectangle.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Generate an algorithm for a sorting machine.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Identify the time complexity of the Insertion Sort algorithm.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Develop an algorithm to sort the following numbers: 5, 3, 9, 1.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Suggest an algorithm to classify musical composition as \u2018romantic\u2019 or \u2018modern\u2019.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Reverse engineer the following code snippet and explain what is happening in 4 sentences.  var x = 3 var y = x + 4",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Construct a SQL query that will retrieve the first 5 records from a table called \"Customers\".",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Explain what a computer algorithm is.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "generate an algorithm to find the first common ancestor of two nodes in a binary tree.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a function that takes in a list of numbers and returns a list of the numbers in reverse order.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a python script to convert a temperature from Celsius to Fahrenheit.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Compile a list of ethical considerations for the development of AI systems.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Create a script to generate an array of random numbers.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Develop an algorithm to find the maximum number in a list.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Create a regex pattern to match all lowercase hexadecimal words",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Code a function to determine if two strings are anagrams of each other.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Create a for loop in Python to print numbers from 1 to 10.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Explain the concept of a hash function.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a script for a customer service chatbot.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write an algorithm to implement a binary search tree.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Sort the following array in ascending order [3, 6,1,8].",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a script for an automated chatbot.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Formulate a query in SQL to retrieve the names of all authors in the database.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "What is the difference between a shallow copy and deep copy in Python?",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Create a program to check if the parenthesis of a string are balanced.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Select the best definition for a machine learning algorithm.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Generate a random U.S. zip code.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Create a function to check if a given year is a leap year.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Design a program that simulates an animal's habitat.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Write a function to check if an integer is a prime number.",
+  "label": 1,
+  "cls": "code"
+ },
+ {
+  "prompt": "Give three tips for staying healthy.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "What are the three primary colors?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Describe the structure of an atom.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "How can we reduce air pollution?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Describe a time when you had to make a difficult decision.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Write a short story in third person narration about a protagonist who has to make an important career decision.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of ten items a person might need for a camping trip",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Discuss the causes of the Great Depression",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Explain the use of word embeddings in Natural Language Processing",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate three verbs that mean the same as \"to apologize\"",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Compare and contrast the Cuban Missile Crisis and the Vietnam War.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of random words.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Who is the world's most famous painter?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Explain the concept of cogging torque.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Look up the boiling point of water.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Describe the life and reign of King Charles II.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Identify the lines of longitude that divides North and South America.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Explain the process of cellular respiration in plants.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of adjectives that describe a person as brave.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Outline the consequences of deforestation.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Develop a plan to reduce electricity usage in a home.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Design a logo for a website about recycling.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a poem that expresses joy.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Brainstorm possible solutions to reduce water pollution.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Explain the concept of artificial intelligence in simple terms.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Design an app for a delivery company.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Calculate the total surface area of a cube with a side length of 5 cm.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "What is the force on a 1 kg mass due to the gravitational force?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Provide one example for a cultural practice.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "What is the product of 6 and 2?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "What type of plant is a skunk cabbage?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Name two types of desert biomes.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of business ideas for a food delivery service.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Imagine you are speaking with a customer who is unsatisfied with the product they bought from you. Construct a response that diffuses the situation.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of methods to reduce food waste.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Propose an idea for a self-driving car.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Explain the concept of a linear regression model using simple language.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Construct a list of tips to help reduce stress.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of marketing strategies to promote a new mobile app.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Design a logo for a mobile application.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of country names in the western hemisphere.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Compute the area of a rectangle with length 10cm and width 5cm.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Design a database to record employee salaries.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a password of 8 characters.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Create a web page about robotics.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "What is the most commonly shared type of content on social media?",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a list of present continuous verbs.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Think of a phrase or idiom containing the word \"sleep\".",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Find the synonyms of the following word: 'Tenacious'.",
+  "label": 0,
+  "cls": "prose"
+ },
+ {
+  "prompt": "Generate a creative birthday wish for a friend.",
+  "label": 0,
+  "cls": "prose"
+ }
+]

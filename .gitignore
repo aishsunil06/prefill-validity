@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Regenerable intermediates, 28 MB each. out/*.json (prompts, generations,
+# results) is checked in so the findings are readable without a rerun.
+out/activations.npz
+out/ckpt.npz
